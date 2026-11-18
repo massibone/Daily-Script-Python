@@ -5,6 +5,7 @@ Uso:
     python exif_extractor.py /percorso/immagini -o output.csv
 """
 
+
 import os
 import csv
 import sys
