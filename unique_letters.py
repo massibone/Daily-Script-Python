@@ -4,3 +4,4 @@
 sentence = 'Jimquicklyrealized'
 count_letters = set(sentence)
 len(count_letters)
+
