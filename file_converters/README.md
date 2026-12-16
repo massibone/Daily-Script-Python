@@ -14,7 +14,7 @@ Convertitore bidirezionale Base64 ↔ File con GUI e CLI.
 - ✅ Validazione e logging completi
 
 ## 📦 Installazione
-```bash
+
 # Nessuna dipendenza esterna!
 # Solo Python 3.7+ standard library
 ```
@@ -22,7 +22,7 @@ Convertitore bidirezionale Base64 ↔ File con GUI e CLI.
 ## 🚀 Uso Rapido
 
 ### GUI (Interfaccia Grafica)
-```bash
+
 python base64_converter.py --gui
 ```
 
@@ -50,13 +50,13 @@ converter.decode_from_file("input.txt", "output.pdf")
 ```
 
 ## 📄 Formato JSON Postman
-```json
+
 {
   "documento": "JVBERi0xLjQKJeLjz9MKMSAwIG9iag...",
   "tipo": "pdf",
   "nome": "fattura.pdf"
 }
-```
+
 
 ## 📝 Formati Supportati
 
