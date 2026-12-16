@@ -27,7 +27,7 @@ python base64_converter.py --gui
 ```
 
 ### CLI Esempi
-```bash
+
 # Base64 → PDF
 python base64_converter.py input.txt output.pdf
 
