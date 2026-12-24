@@ -7,7 +7,6 @@ from pathlib import Path
 from datetime import datetime
 import re
 
-
 class DataETL:
     """
     Snippet modulare per ETL (Extract, Transform, Load).
