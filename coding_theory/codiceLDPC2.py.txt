@@ -2,7 +2,6 @@ import numpy as np
 from scipy.sparse import csr_matrix
 import random
 
-
 class LDPC:
     def __init__(self, N, K, weight_row=3, weight_col=6):
         """
